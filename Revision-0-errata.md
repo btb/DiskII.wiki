@@ -2,7 +2,7 @@ One peculiarity of the original Disk II is that the layout of the address and da
 
 While converting the Disk II circuit to use an EPROM (or EEPROM) to hold the firmware instead, I designed it to use the EPROMs nominal pin ordering. Therefore it needs the proper, unscrambled, P5 firmware burnt to it.
 
-This conversion also left some of the routing in a broken state, namely connecting the data bus between P5 and the 74LS323 shift register. In order to make revision 0 of my card work, you must cut all 8 data lines going to the '323 and reconnect them in the correct order.
+Unfortunately my conversion also left some of the routing in a broken state, namely connecting the data bus between P5 and the 74LS323 shift register. In order to make revision 0 of my card work, you must cut all 8 data lines going to the '323 and reconnect them in the correct order.
 
 Cut all 8 lines as shown here on the back of the card:
 ![cut](https://user-images.githubusercontent.com/149551/196912035-40037c50-85e6-4b0c-ba0b-bb9f9cdc2413.png)
