@@ -5,4 +5,4 @@ The original Disk II cards from Apple use the MPS-U51, an obsolete and very hard
 * Connect pads 1 and 3 of Q2 together
 * Connect pads 1 and 3 of Q3 together
 
-You can also replace Q2 and Q3 with an easier-to-find transistor. I've tried it with simple 3906s and it worked fine. Make sure you connect them with E, B, C on the correct pins. YMMV.
+You can also replace Q2 and Q3 with an easier-to-find PNP transistor. I've tried it with simple 3906s and it worked fine. Make sure you connect them with E, B, C on the correct pins. YMMV.
