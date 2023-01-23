@@ -7,5 +7,5 @@ Unfortunately my conversion also left some of the routing in a broken state, nam
 Cut all 8 lines as shown here on the back of the card:
 ![cut](https://user-images.githubusercontent.com/149551/196912035-40037c50-85e6-4b0c-ba0b-bb9f9cdc2413.png)
 
-And reconnect the data lines by soldering wires (wire-wrapping wire is recommended) to reconnect the data lines:
+And reconnect the data lines by soldering wires (wire-wrapping or magnet wire is recommended) to reconnect the data lines:
 ![reconnect](https://user-images.githubusercontent.com/149551/196912062-a656f21d-837d-4a25-8d3b-2a480d43e4e4.png)
